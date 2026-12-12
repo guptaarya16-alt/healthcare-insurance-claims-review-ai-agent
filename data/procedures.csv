@@ -1,0 +1,7 @@
+code,description,typical_amount,requires_prior_auth,allowed_dx_prefixes
+PRC-100,Office visit - established patient,150.00,false,
+PRC-210,MRI of the knee,1200.00,true,M;S
+PRC-305,Physical therapy session,140.00,false,M;S;G
+PRC-410,Screening colonoscopy,1800.00,false,Z;K
+PRC-520,Allergy skin test panel,350.00,false,J;L;T
+PRC-630,Overnight sleep study,2200.00,true,G;R

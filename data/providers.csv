@@ -1,0 +1,8 @@
+provider_id,specialty,in_network
+PRV-201,family_medicine,true
+PRV-202,orthopedics,true
+PRV-203,radiology,true
+PRV-204,gastroenterology,true
+PRV-205,allergy,false
+PRV-206,sleep_medicine,true
+PRV-207,physical_therapy,true
